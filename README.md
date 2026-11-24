@@ -24,6 +24,7 @@ This repo has all my lab submissions for the DSA course. Each folder is one lab 
 | [Lab 07](./dsa-lab-07/) | Circular Queues and Deques | 6 tasks |
 | [Lab 08](./dsa-lab-08/) | Binary Trees and Binary Search Trees | 6 tasks |
 | [Lab 09](./dsa-lab-09/) | Student Help Desk System (Linked List & Queue) | 1 task |
+| [Lab 11](./dsa-lab-11/) | Heaps and Sorting Algorithms | 5 tasks |
 
 ---
 
@@ -173,6 +174,22 @@ Combines a singly linked list and a FIFO linked queue into an interactive studen
 | File | What it does |
 |------|--------------|
 | [student_help_desk.cpp](./dsa-lab-09/student_help_desk.cpp) | Manages student records in a singly linked list and processes support requests in a FIFO linked queue with full memory cleanup on exit |
+
+---
+
+## Lab 11 - Heaps and Sorting Algorithms
+
+**Folder:** [`dsa-lab-11/`](./dsa-lab-11/)
+
+Covers max-heap construction, ascending heap sort, an array-based max-heap priority queue, normal and early-exit bubble sort, and selection sort with comparison and swap counts.
+
+| File | What it does |
+|------|--------------|
+| [Q1.cpp](./dsa-lab-11/Q1.cpp) | Max-heap construction (`maxHeapify`, `buildMaxHeap`) with level-by-level tree output and heap property verification |
+| [Q2.cpp](./dsa-lab-11/Q2.cpp) | Ascending heap sort (`heapSort`) printing the active heap and sorted suffix after every swap and heapify step |
+| [Q3.cpp](./dsa-lab-11/Q3.cpp) | Array-based max-heap priority queue (`capacity = 20`) for `Job` records with automated tests and an interactive menu |
+| [Q4.cpp](./dsa-lab-11/Q4.cpp) | Normal and early-exit optimized bubble sort with per-pass output, comparison counts, and swap counts |
+| [Q5.cpp](./dsa-lab-11/Q5.cpp) | Selection sort with comparison/swap counts and a side-by-side summary against both bubble sort versions |
 
 ---
 
