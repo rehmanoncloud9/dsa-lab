@@ -25,6 +25,7 @@ This repo has all my lab submissions for the DSA course. Each folder is one lab 
 | [Lab 08](./dsa-lab-08/) | Binary Trees and Binary Search Trees | 6 tasks |
 | [Lab 09](./dsa-lab-09/) | Student Help Desk System (Linked List & Queue) | 1 task |
 | [Lab 11](./dsa-lab-11/) | Heaps and Sorting Algorithms | 5 tasks |
+| [Lab 12](./dsa-lab-12/) | Sorting Algorithms (Bubble, Selection, Insertion, Quick Sort) | 4 tasks |
 
 ---
 
@@ -190,6 +191,21 @@ Covers max-heap construction, ascending heap sort, an array-based max-heap prior
 | [Q3.cpp](./dsa-lab-11/Q3.cpp) | Array-based max-heap priority queue (`capacity = 20`) for `Job` records with automated tests and an interactive menu |
 | [Q4.cpp](./dsa-lab-11/Q4.cpp) | Normal and early-exit optimized bubble sort with per-pass output, comparison counts, and swap counts |
 | [Q5.cpp](./dsa-lab-11/Q5.cpp) | Selection sort with comparison/swap counts and a side-by-side summary against both bubble sort versions |
+
+---
+
+## Lab 12 - Sorting Algorithms
+
+**Folder:** [`dsa-lab-12/`](./dsa-lab-12/)
+
+Implements and compares bubble sort (normal and optimized), selection sort, insertion sort, and recursive quick sort with Lomuto partitioning across mixed, sorted, reverse-sorted, nearly sorted, repeated/negative, and boundary inputs.
+
+| File | What it does |
+|------|--------------|
+| [Q1.cpp](./dsa-lab-12/Q1.cpp) | Normal and early-exit optimized bubble sort with pass-by-pass output, comparison counts, and swap counts |
+| [Q2.cpp](./dsa-lab-12/Q2.cpp) | Selection sort placing the minimum element per pass with conditional swap (`minIdx != i`) |
+| [Q3.cpp](./dsa-lab-12/Q3.cpp) | Insertion sort using `key` and right shifts, with safe `j >= 0` check and nearly-sorted testing |
+| [Q4.cpp](./dsa-lab-12/Q4.cpp) | Recursive quick sort using Lomuto partitioning (`arr[high]` pivot), marking pivot positions and recursive ranges |
 
 ---
 
